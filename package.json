@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-mastercard-locations",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Locations API accesses MasterCard's ATM and Merchant location database.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-mastercard-locations",
